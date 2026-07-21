@@ -1,0 +1,35 @@
+================================================================================
+FINANCIAL FILING SUMMARY REPORT: ALPHACORP INTERNATIONAL
+FISCAL YEAR REPORTING RANGE: 2025
+================================================================================
+
+### SECTION II: STATEMENT OF CONSOLIDATED FINANCIAL POSITION
+
+The company’s macro capital structure components have shifted across the concluding operational cycles. Below is the structural layout detailing our working capital assets and liability exposures as of the close of business on December 31, 2025.
+
+#### Table 1.1: Current Balance Sheet Metrics
+
+| Accounting Category Ledger Element | Balance Ledger Valuation (USD) |
+| :--- | :--- |
+| **Cash and Cash Equivalents** | $2,450,000 |
+| **Short-Term Marketable Investments** | $1,150,000 |
+| **Accounts Receivable Net Portfolio** | $1,800,000 |
+| **TOTAL REGISTERED CURRENT ASSETS** | **$5,400,000** |
+| | |
+| **Accounts Payable Obligations** | $1,250,000 |
+| **Accrued Short-Term Operating Expenses** | $750,000 |
+| **TOTAL REGISTERED CURRENT LIABILITIES** | **$2,000,000** |
+
+#### Table 1.2: Capital Leverage Architecture
+
+| Liability & Equity Line Items | Balance Ledger Valuation (USD) |
+| :--- | :--- |
+| **Short-Term Borrowings and Notes** | $900,000 |
+| **Long-Term Senior Debt Obligations** | $2,700,000 |
+| **TOTAL OUTSTANDING COMPANY DEBT** | **$3,600,000** |
+| | |
+| **Common Stock Ownership Equity** | $1,500,000 |
+| **Retained Earnings Surplus Balance** | $3,300,000 |
+| **TOTAL SHAREHOLDERS EQUITY CAPITAL** | **$4,800,000** |
+
+Note: Current operational assets or debt positions are subject to standard verification adjustments as reported under internal tracking mechanisms on page 18 of the main system log.
